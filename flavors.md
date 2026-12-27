@@ -62,6 +62,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Caramel Apple — 2014
 - [ ] Chicken & Waffles — 2026
 - [ ] Chocolate Covered Pretzel — 2025
+- [ ] Chocolate Strawberry — 2016
+  Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
 - [ ] Churro
 - [ ] Cinnamon Bun
 - [ ] Cookie Dough — 2014
