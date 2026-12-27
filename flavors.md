@@ -71,6 +71,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [Walmart product listing](https://www.walmart.com/ip/20798009037)
 - [ ] Fruit Punch — 2014
 - [ ] Gingerbread — 2012
+- [ ] Jelly Donut — 2017
+  Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
 - [ ] Kettle Corn — 2018
   Source: [source](https://www.confectionerynews.com/Article/2017/12/20/Pina-Colada-Oreos-Three-new-flavors-coming-to-the-US/)
 - [ ] Key Lime Pie — 2015
