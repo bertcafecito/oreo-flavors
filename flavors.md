@@ -57,6 +57,8 @@ Different cookie formats are included for collectors who want to count them sepa
   Source: [source](https://www.theimpulsivebuy.com/wordpress/2017/06/14/review-coconut-oreo-thins/)
 - [ ] Thins Extra Stuf
   Source: [source](https://www.oreo.com/products/oreo-thins-extra-stuf-chocolate-sandwich-cookies?Size=1+Pack)
+- [ ] Thins Pistachio — 2018
+  Source: [source](https://www.tastingtable.com/695300/new-oreo-flavors/)
 
 ## Seasonal & limited editions
 
