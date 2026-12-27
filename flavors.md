@@ -22,6 +22,8 @@ United States; both current and past releases. No guarantee of current availabil
 - [ ] Toffee Crunch
 - [ ] Chocolate Hazelnut (Chocolate wafers) — 2021
   Source: [source](https://www.brandeating.com/2021/01/new-oreo-chocolate-hazelnut-and-java-chip-cookies-land-on-store-shelves.html?hl=en)
+- [ ] Chocolate Peanut Butter Pie — 2018
+  Source: [source](https://www.brandeating.com/2018/06/new-chocolate-peanut-butter-pie-oreos-and-pistachio-oreo-thins-arrive.html?hl=en&version=v1)
 
 ## Cookie & filling variations
 
