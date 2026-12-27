@@ -39,6 +39,8 @@ Different cookie formats are included for collectors who want to count them sepa
 - [ ] Gluten Free Lemon
 - [ ] Gluten Free Mint
 - [ ] Zero Sugar
+- [ ] The Most Oreo Oreo — 2023
+  Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
 
 ## Seasonal & limited editions
 
