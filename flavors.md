@@ -85,6 +85,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Strawberries & Creme — 2013
 - [ ] Strawberry Frosted Donut — 2021
   Source: [source](https://www.perfumerflavorist.com/flavor/sweet-applications/news/21875245/oreo-to-release-limited-edition-strawberry-frosted-donut-flavor)
+- [ ] Waffles & Syrup — 2017
+  Source: [source](https://www.cityscenecolumbus.com/arts-and-entertainment/scene-online/oreo-flavors-you-definitely-forgot-existed/)
 - [ ] Watermelon — 2013
 
 ## Collaborations
