@@ -51,6 +51,8 @@ Different cookie formats are included for collectors who want to count them sepa
   Source: [source](https://www.mondelezinternational.com/news/oreo-unveils-new-flavor-innovations-to-kickstart-2025/)
 - [ ] Thins Salted Caramel — 2017
   Source: [source](https://www.theimpulsivebuy.com/wordpress/2017/06/06/spotted-on-shelves-salted-caramel-and-coconut-oreo-thins/)
+- [ ] Thins Coconut — 2017
+  Source: [source](https://www.theimpulsivebuy.com/wordpress/2017/06/14/review-coconut-oreo-thins/)
 
 ## Seasonal & limited editions
 
