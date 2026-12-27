@@ -60,6 +60,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Blueberry Pie — 2016
 - [ ] Candy Corn — 2012
 - [ ] Caramel Apple — 2014
+- [ ] Caramel Coconut — 2020
+  Source: [source](https://www.wral.com/archive/18868726/)
 - [ ] Carrot Cake — 2019
   Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
 - [ ] Cherry Blossom Matcha Thins — 2025
