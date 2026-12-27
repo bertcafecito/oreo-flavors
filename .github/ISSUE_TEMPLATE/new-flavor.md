@@ -1,27 +1,31 @@
 ---
 name: New Oreo Flavor
-about: Suggest an Oreo flavor for the master list
+about: Suggest a missing Oreo flavor or cookie variety
 title: "[Flavor] "
-labels: new-flavor
+labels: enhancement
 assignees: ''
 ---
 
 ## Flavor name
 
-What is the Oreo flavor called?
+What is the exact name on the packaging?
 
-## Country / Region
+## Market and release
 
-Where is or was it sold?
+- Country/region:
+- Year (if known):
+- Category (classic, variation, seasonal/limited, collaboration, international):
+- Status (current, limited, seasonal, discontinued, unknown):
 
-## Status
+## Supporting evidence
 
-Current / Limited / Seasonal / Discontinued / Unknown
+Provide at least one product page, official announcement, retailer listing, credible article, or original packaging photo. Explain what it verifies. Avoid sharing private information.
 
-## Source
+## What makes this distinct?
 
-Provide a link, photo, product listing, or other evidence.
+Describe how it differs from flavors already listed, if relevant.
 
-## Additional information
+## Before submitting
 
-Anything else that might help verify the flavor.
+- [ ] I searched the catalog and open issues for duplicates.
+- [ ] I provided credible evidence and marked uncertain details as unknown.

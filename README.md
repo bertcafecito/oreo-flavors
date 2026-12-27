@@ -38,7 +38,13 @@ Use GitHub's **Sync fork** → **Update branch** when new flavors are added upst
 
 ## Contribute a missing flavor
 
-Open a [new flavor issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.md) or submit a pull request that adds the flavor and supporting source. Keep personal checkmarks and tasting notes out of upstream pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+Everyone is welcome to contribute, even without coding experience.
+
+- [Suggest a new flavor](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.md).
+- [Report a catalog correction](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=catalog-correction.md).
+- Submit a pull request with a new unchecked entry or correction and a supporting source.
+
+Keep personal checkmarks and tasting notes in your own fork. Read our [contribution guidelines](CONTRIBUTING.md) and [community code of conduct](CODE_OF_CONDUCT.md) before contributing.
 
 ## Repository files
 
@@ -47,6 +53,7 @@ Open a [new flavor issue](https://github.com/cafecitosoftware/oreo-flavors/issue
 | [flavors.md](flavors.md) | Master checklist; edit this in your fork |
 | [tasting-notes.md](tasting-notes.md) | Optional personal tasting journal |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to suggest or add releases |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community behavior and moderation guidelines |
 | [LICENSE](LICENSE) | Project license |
 
 ## Disclaimer

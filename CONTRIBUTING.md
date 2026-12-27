@@ -1,28 +1,71 @@
-# Contributing
+# Contributing to Oreo Flavor Tasting
 
-Thanks for helping build the Oreo flavor checklist! 🍪
+Everyone is welcome to help improve the catalog. You do not need programming experience, a personal fork, or a tasting review to suggest a flavor.
 
-The original repository contains an unchecked catalog. Your fork is your personal tasting checklist.
+## Choose how to contribute
 
-## Suggest a flavor
+| I want to… | What to do |
+| --- | --- |
+| Suggest a missing flavor | [Open a new flavor issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.md). |
+| Correct a name, date, region, or source | [Open a catalog correction issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=catalog-correction.md). |
+| Add or fix an entry myself | Open a pull request against the upstream repository's `main` branch. |
+| Track what I have tasted | [Fork the repository](https://github.com/cafecitosoftware/oreo-flavors/fork) and update your own checklist. |
 
-Open a **New Oreo Flavor** issue with the product name, country or region, release year (if known), and a credible source.
+Before submitting, search [flavors.md](flavors.md) and existing issues and pull requests for duplicates. If you find an open discussion about the same product, add your evidence there instead.
 
-## Add or correct a flavor via pull request
+## What belongs in the catalog?
 
-1. Fork the repository.
-2. Create a clean branch based on the latest upstream `main`, not your personal tasting commits. Git users can run `git fetch upstream` and `git switch -c add-flavor upstream/main` after adding the original repository as the `upstream` remote. If you're not comfortable doing this, submit an issue instead.
-3. Search [`flavors.md`](flavors.md) for duplicate names and alternate spellings.
-4. Add the new entry to the best category using `- [ ] Flavor Name — Country/Region (if outside the U.S.) — Year (if known)`. Omit unknown details. Use an unchecked box; never submit personal checkmarks.
-5. Add a supporting source link in the relevant section. Official product pages, announcements, retailer listings, or credible food reporting are welcome. A photo of packaging can also be included as evidence in your PR.
-6. Open a pull request against upstream `main`. Explain the product, region, known release details and sources.
+- Officially released Oreo sandwich-cookie flavors, including regional, seasonal, limited-edition, discontinued, and collaboration releases.
+- Meaningfully different recipes, fillings, wafers, and selected cookie formats (for example, Double Stuf, Thins, and Gluten Free).
+- Regional variants when there is evidence of a distinct product or recipe.
 
-## Catalog guidelines
+Do not add rumors, homemade recipes, ordinary packaging-size changes, artwork-only editions, or identical rereleases. Do not treat an old listing as proof that a flavor is currently available.
 
-- Treat materially different flavors, fillings, wafers and selected formats as separate entries.
-- Avoid counting packaging sizes, artwork-only editions or repeat releases of an identical recipe as distinct flavors.
-- Distinguish genuinely different regional recipes when supported by evidence.
-- Never infer current availability from an older product listing.
-- Keep one flavor addition per PR when practical, and keep all personal tasting notes in your own fork.
+## Evidence
 
-Maintainers may correct names, formatting, duplicates or request evidence. Thank you for contributing!
+Provide at least one credible source for each proposed addition or factual correction. Prefer a manufacturer product page or official announcement. Established retailers, credible reporting, or original packaging photos are also useful.
+
+Include the product name, market/country, release year if known, and a brief explanation of what the source establishes. Leave uncertain information unknown; do not invent a year or claim a release is current without evidence. Do not upload private information or images you do not have permission to share.
+
+## Submit a pull request
+
+1. Fork this repository.
+2. Create a clean contribution branch based on the latest upstream `main`. Keep personal tasting commits on a separate branch.
+3. Edit [flavors.md](flavors.md), adding or correcting the entry in the appropriate category. Use this format:
+
+   ```markdown
+   - [ ] Flavor Name — Country/Region — Year
+   ```
+
+   Omit country for U.S. releases and omit the year if unknown. Add a supporting source link to the relevant section.
+4. Keep all master-list boxes unchecked. Do not change `tasting-notes.md` for personal ratings, or submit checked boxes from your fork.
+5. Open a PR targeting `cafecitosoftware/oreo-flavors:main`; complete the pull request template and link any related issue with `Closes #123` (replace 123 with the actual issue number).
+6. Respond to maintainer feedback. Keep changes focused; one flavor or one correction per PR is preferred when practical.
+
+### Git users
+
+If you cloned your fork, first add the upstream remote (if it is not already configured):
+
+```bash
+git remote add upstream https://github.com/cafecitosoftware/oreo-flavors.git
+git fetch upstream
+git switch -c add-oreo-flavor upstream/main
+```
+
+After editing and committing your changes, push your branch to your fork and open a pull request.
+
+## Maintainer review
+
+Maintainers should check that:
+
+- The product fits the catalog scope and is not a duplicate.
+- The supporting evidence confirms the proposed information.
+- The name, category, region, and release details are accurate or appropriately qualified.
+- New entries are unchecked, links work, and personal tasting changes are excluded.
+- The PR is focused and the catalog remains readable.
+
+Maintainers may request clarification, suggest edits, merge accepted changes, or close out-of-scope proposals with an explanation. Suggestions are reviewed as time permits; acceptance or a response date is not guaranteed.
+
+## Community standards
+
+Be respectful, welcoming, and constructive. Follow our [Code of Conduct](CODE_OF_CONDUCT.md). Thanks for helping other collectors discover Oreo varieties!

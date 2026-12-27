@@ -1,29 +1,22 @@
-## New Oreo Flavor
+## Summary
 
-### Flavor
+Describe the new flavor, catalog correction, or documentation improvement.
 
-**Name:** 
+**Related issue:** <!-- e.g. Closes #123; leave blank if none -->
 
-**Category:** 
+## Catalog details (if applicable)
 
-**Region/Country:** 
+- **Flavor name:**
+- **Category:**
+- **Country/region:**
+- **Release year (if known):**
+- **Status (if known):**
+- **Supporting source(s):**
 
-**Release year:** 
+## Contributor checklist
 
-**Status:** 
-
-**Limited edition:** Yes / No / Unknown
-
-### Evidence
-
-**Source:** 
-
-**Where found:** 
-
-### Checklist
-
-- [ ] I searched for an existing entry to avoid duplicates.
-- [ ] I updated `flavors.md`.
-- [ ] I provided a source or explained my evidence.
-- [ ] I checked the formatting.
-- [ ] All new checklist entries are unchecked; no personal checkmarks or notes are included.
+- [ ] I read [CONTRIBUTING.md](https://github.com/cafecitosoftware/oreo-flavors/blob/main/CONTRIBUTING.md) and searched for duplicates.
+- [ ] I added or corrected the relevant information and provided supporting evidence where applicable.
+- [ ] My changes are focused and follow the existing Markdown format.
+- [ ] All master-list entries remain unchecked; no personal ratings or tasting notes are included.
+- [ ] I reviewed my changes for accuracy and working links.
