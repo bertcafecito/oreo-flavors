@@ -41,6 +41,8 @@ Different cookie formats are included for collectors who want to count them sepa
 - [ ] Zero Sugar
 - [ ] The Most Oreo Oreo — 2023
   Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
+- [ ] Thins Lemon
+  Source: [source](https://www.oreo.com/collections/all?collection=Fudge+Covered&collection=Thins&productType=Cookies)
 
 ## Seasonal & limited editions
 
