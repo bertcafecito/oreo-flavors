@@ -121,6 +121,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [source](https://www.theimpulsivebuy.com/wordpress/2019/06/20/marshmallow-moon-oreo-cookies-review/)
 - [ ] Mississippi Mud Pie — 2017
   Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
+- [ ] Mocha Caramel Latte — 2022
+  Source: [source](https://www.wrtv.com/news/oreo-release-mocha-caramel-latte-cookies/)
 - [ ] Mystery (Fruity Pebbles) — 2017
 - [ ] Neapolitan
 - [ ] Peanut Butter & Jelly — 2017
