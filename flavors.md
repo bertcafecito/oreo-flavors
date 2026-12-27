@@ -72,6 +72,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Key Lime Pie — 2015
   Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
 - [ ] Limeade — 2014
+- [ ] Maple Creme — 2019
+  Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
 - [ ] Marshmallow Crispy — 2014
 - [ ] Mississippi Mud Pie — 2017
   Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
