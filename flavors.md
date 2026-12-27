@@ -60,6 +60,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Blueberry Pie — 2016
 - [ ] Candy Corn — 2012
 - [ ] Caramel Apple — 2014
+- [ ] Cherry Blossom Matcha Thins — 2025
+  Source: [source](https://www.brandeating.com/2025/05/oreo-giving-away-1000-packages-of-cherry-blossom-matcha-oreo-thins.html)
 - [ ] Cherry Cola — 2018
   Source: [source](https://www.confectionerynews.com/Article/2017/12/20/Pina-Colada-Oreos-Three-new-flavors-coming-to-the-US/)
 - [ ] Chicken & Waffles — 2026
