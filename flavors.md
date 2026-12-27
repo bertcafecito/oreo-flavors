@@ -45,6 +45,8 @@ Different cookie formats are included for collectors who want to count them sepa
   Source: [source](https://www.oreo.com/collections/all?collection=Fudge+Covered&collection=Thins&productType=Cookies)
 - [ ] Mini Peanut Butter — 2025
   Source: [source](https://www.mondelezinternational.com/news/oreo-unveils-new-flavor-innovations-to-kickstart-2025/)
+- [ ] Irish Creme Thins — 2025
+  Source: [source](https://www.mondelezinternational.com/news/oreo-unveils-new-flavor-innovations-to-kickstart-2025/)
 
 ## Seasonal & limited editions
 
