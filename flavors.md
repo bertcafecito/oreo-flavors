@@ -159,6 +159,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [source](https://www.perfumerflavorist.com/flavor/sweet-applications/news/21875245/oreo-to-release-limited-edition-strawberry-frosted-donut-flavor)
 - [ ] Tiramisu — 2020
   Source: [source](https://www.wrtv.com/news/tiramisu-oreos-are-now-in-stores-limited-time/)
+- [ ] Toasted Coconut — 2015
+  Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
 - [ ] Waffles & Syrup — 2017
   Source: [source](https://www.cityscenecolumbus.com/arts-and-entertainment/scene-online/oreo-flavors-you-definitely-forgot-existed/)
 - [ ] Watermelon — 2013
