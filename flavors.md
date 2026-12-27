@@ -63,6 +63,8 @@ Different cookie formats are included for collectors who want to count them sepa
   Source: [source](https://www.tastingtable.com/695300/new-oreo-flavors/)
 - [ ] Thins Tiramisu — 2024
   Source: [source](https://www.bakingbusiness.com/articles/60995-oreo-introduces-two-new-flavors)
+- [ ] Thins Latte — 2019
+  Source: [source](https://www.brandeating.com/2022/03/new-mocha-caramel-latte-oreos-arriving-april-2022.html?hl=en)
 
 ## Seasonal & limited editions
 
