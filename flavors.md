@@ -73,6 +73,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [Walmart product listing](https://www.walmart.com/ip/20798009037)
 - [ ] Fruit Punch — 2014
 - [ ] Gingerbread — 2012
+- [ ] Hot & Spicy Cinnamon — 2018
+  Source: [source](https://www.snackandbakery.com/articles/91016-oreo-chocolate-hazelnut-and-spicy-hot-cinnamon-flavors)
 - [ ] Jelly Donut — 2017
   Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
 - [ ] Kettle Corn — 2018
