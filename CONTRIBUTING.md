@@ -6,8 +6,9 @@ Everyone is welcome to help improve the catalog. You do not need programming exp
 
 | I want to… | What to do |
 | --- | --- |
-| Suggest a missing flavor | [Open a new flavor issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.md). |
-| Correct a name, date, region, or source | [Open a catalog correction issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=catalog-correction.md). |
+| Suggest a missing flavor | [Open a new flavor issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.yml). |
+| Correct a name, date, region, or source | [Open a catalog correction issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=catalog-correction.yml). |
+| Suggest a project improvement | [Open a project suggestion](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=project-suggestion.yml). |
 | Add or fix an entry myself | Open a pull request against the upstream repository's `main` branch. |
 | Track what I have tasted | [Fork the repository](https://github.com/cafecitosoftware/oreo-flavors/fork) and update your own checklist. |
 

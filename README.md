@@ -40,8 +40,9 @@ Use GitHub's **Sync fork** → **Update branch** when new flavors are added upst
 
 Everyone is welcome to contribute, even without coding experience.
 
-- [Suggest a new flavor](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.md).
-- [Report a catalog correction](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=catalog-correction.md).
+- [Suggest a new flavor](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.yml).
+- [Report a catalog correction](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=catalog-correction.yml).
+- [Suggest a project improvement](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=project-suggestion.yml).
 - Submit a pull request with a new unchecked entry or correction and a supporting source.
 
 Keep personal checkmarks and tasting notes in your own fork. Read our [contribution guidelines](CONTRIBUTING.md) and [community code of conduct](CODE_OF_CONDUCT.md) before contributing.

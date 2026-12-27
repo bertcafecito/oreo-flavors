@@ -1,0 +1,56 @@
+name: "🔎 Correct a catalog entry"
+description: "Fix an inaccurate flavor name, release date, region, duplicate, category, or source link."
+title: "[Correction]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the checklist accurate! Locate the relevant entry in [flavors.md](https://github.com/cafecitosoftware/oreo-flavors/blob/main/flavors.md) before submitting.
+  - type: dropdown
+    id: correction-type
+    attributes:
+      label: What needs correcting?
+      options:
+        - Flavor or product name
+        - Country or region
+        - Release year or status
+        - Duplicate entry
+        - Incorrect category
+        - Broken or incorrect source
+        - Other catalog issue
+    validations:
+      required: true
+  - type: input
+    id: affected-entry
+    attributes:
+      label: Affected flavor or section
+      description: Give the exact checklist entry, section name, or a link to the relevant line.
+      placeholder: e.g. Blueberry Pie or Seasonal & limited editions
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-correction
+    attributes:
+      label: Proposed correction
+      description: Explain what is currently listed and what should be changed. For duplicates, list both entries.
+      placeholder: |
+        Current entry:
+        Suggested change:
+    validations:
+      required: true
+  - type: textarea
+    id: supporting-evidence
+    attributes:
+      label: Evidence or verification details
+      description: Supply a source, a packaging photo, the broken URL, or a clear explanation of how to verify the problem.
+      placeholder: Add a link, photo, or verification steps here.
+    validations:
+      required: true
+  - type: checkboxes
+    id: contributor-checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and pull requests for this correction.
+          required: true

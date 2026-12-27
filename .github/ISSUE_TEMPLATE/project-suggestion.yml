@@ -1,0 +1,41 @@
+name: "💡 Project suggestion"
+description: "Suggest improvements to the checklist, tasting journal, documentation, or contribution process."
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for improving the Oreo checklist? We'd love to hear it.
+        For missing flavors or factual corrections, please use the [other issue forms](https://github.com/cafecitosoftware/oreo-flavors/issues/new/choose).
+  - type: dropdown
+    id: suggestion-area
+    attributes:
+      label: Area of improvement
+      options:
+        - Checklist organization
+        - Personal tasting tracker
+        - Documentation
+        - Community contributions
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your suggestion
+      description: What would you like to improve? Describe the problem and the change you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Optional. Add examples, links, or screenshots if useful.
+  - type: checkboxes
+    id: contributor-checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues to see if this suggestion has already been raised.
+          required: true

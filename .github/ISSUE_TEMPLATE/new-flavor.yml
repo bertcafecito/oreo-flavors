@@ -1,0 +1,84 @@
+name: "🍪 Suggest a new Oreo flavor"
+description: "Add a missing Oreo cookie flavor, regional release, or distinct variety to the master checklist."
+title: "[Flavor]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping us discover more Oreo varieties! Please submit **one distinct product per issue**.
+        Before submitting, check the [flavor list](https://github.com/cafecitosoftware/oreo-flavors/blob/main/flavors.md) and [existing issues](https://github.com/cafecitosoftware/oreo-flavors/issues?q=is%3Aissue) for duplicates. Read our [contribution guidelines](https://github.com/cafecitosoftware/oreo-flavors/blob/main/CONTRIBUTING.md) for what belongs in the catalog.
+  - type: input
+    id: flavor-name
+    attributes:
+      label: Oreo flavor or product name
+      description: Use the name shown on the package or official listing.
+      placeholder: e.g. Golden Oreo
+    validations:
+      required: true
+  - type: input
+    id: market
+    attributes:
+      label: Country or region
+      description: Where was this product released or sold? If you do not know, enter Unknown.
+      placeholder: e.g. United States, Japan, or Unknown
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Suggested checklist category
+      description: Choose the best fit. Maintainers can adjust it during review.
+      options:
+        - Classic & everyday flavors
+        - Cookie & filling variations
+        - Seasonal & limited editions
+        - Collaborations
+        - International & regional flavors
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: release-year
+    attributes:
+      label: Release year
+      description: Leave blank if unknown. A documented release or rerelease year is fine.
+      placeholder: e.g. 2026
+  - type: dropdown
+    id: release-status
+    attributes:
+      label: Release status
+      description: Select Unknown if you cannot verify current availability.
+      options:
+        - Current release
+        - Limited edition
+        - Seasonal or returning release
+        - Discontinued
+        - Unknown
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: |
+        Add at least one credible source, such as an official product page, brand announcement, retailer listing, reputable article, or original packaging photograph.
+        You can paste a link or attach a photo directly here. Explain what it verifies. Avoid uploading receipts with personal information or photos you do not have permission to share.
+      placeholder: Product link or packaging photo, plus any confirmed release details.
+    validations:
+      required: true
+  - type: textarea
+    id: distinguishing-details
+    attributes:
+      label: Additional details
+      description: Optional. What makes this cookie different? Mention its wafer, filling, regional recipe, or retailer exclusive if known.
+      placeholder: Describe the distinctive flavor, if helpful.
+  - type: checkboxes
+    id: contributor-checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the checklist and existing issues for duplicates.
+          required: true
+        - label: I included supporting evidence and did not guess any release details.
+          required: true
