@@ -23,6 +23,7 @@
 ### Checklist
 
 - [ ] I searched for an existing entry to avoid duplicates.
-- [ ] I updated `FLAVORS.md`.
+- [ ] I updated `flavors.md`.
 - [ ] I provided a source or explained my evidence.
 - [ ] I checked the formatting.
+- [ ] All new checklist entries are unchecked; no personal checkmarks or notes are included.

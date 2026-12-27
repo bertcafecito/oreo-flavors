@@ -1,59 +1,28 @@
 # Contributing
 
-Thanks for helping build the Oreo flavor database! 🍪
+Thanks for helping build the Oreo flavor checklist! 🍪
 
-## Adding a new flavor
+The original repository contains an unchecked catalog. Your fork is your personal tasting checklist.
 
-Please use a Pull Request for all additions.
+## Suggest a flavor
 
-### 1. Fork the repository
+Open a **New Oreo Flavor** issue with the product name, country or region, release year (if known), and a credible source.
 
-Create your own fork on GitHub.
+## Add or correct a flavor via pull request
 
-### 2. Create a branch
+1. Fork the repository.
+2. Create a clean branch based on the latest upstream `main`, not your personal tasting commits. Git users can run `git fetch upstream` and `git switch -c add-flavor upstream/main` after adding the original repository as the `upstream` remote. If you're not comfortable doing this, submit an issue instead.
+3. Search [`flavors.md`](flavors.md) for duplicate names and alternate spellings.
+4. Add the new entry to the best category using `- [ ] Flavor Name — Country/Region (if outside the U.S.) — Year (if known)`. Omit unknown details. Use an unchecked box; never submit personal checkmarks.
+5. Add a supporting source link in the relevant section. Official product pages, announcements, retailer listings, or credible food reporting are welcome. A photo of packaging can also be included as evidence in your PR.
+6. Open a pull request against upstream `main`. Explain the product, region, known release details and sources.
 
-Use a descriptive branch name, for example:
+## Catalog guidelines
 
-```text
-add-strawberry-oreo
-```
+- Treat materially different flavors, fillings, wafers and selected formats as separate entries.
+- Avoid counting packaging sizes, artwork-only editions or repeat releases of an identical recipe as distinct flavors.
+- Distinguish genuinely different regional recipes when supported by evidence.
+- Never infer current availability from an older product listing.
+- Keep one flavor addition per PR when practical, and keep all personal tasting notes in your own fork.
 
-### 3. Add the flavor
-
-- `FLAVORS.md`
-
-### 4. Provide evidence
-
-A source is strongly encouraged. Good sources include:
-
-- Manufacturer product pages
-- Product packaging
-- Retailer listings
-- Reputable news or food publications
-- Your own photograph of the packaging
-
-If you personally found the product, explain where and when you found it.
-
-### 5. Avoid duplicates
-
-Search the repository before submitting a new flavor.
-
-If the same flavor exists in another country or substantially different release, explain why it should be a separate entry.
-
-### 6. Open a Pull Request
-
-Your Pull Request should clearly explain:
-
-- What flavor you are adding
-- Where it is/was sold
-- Whether it is limited edition
-- Any known release information
-- Your source/evidence
-
-## Pull Request expectations
-
-Please keep one flavor addition per Pull Request when practical. This makes reviewing and merging submissions easier.
-
-Maintainers may edit formatting, correct duplicate entries, or request additional evidence.
-
-Thank you for helping document Oreo flavors from around the world!
+Maintainers may correct names, formatting, duplicates or request evidence. Thank you for contributing!

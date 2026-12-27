@@ -1,59 +1,54 @@
 # 🍪 Oreo Flavor Tasting
 
-A community-maintained checklist and database of Oreo flavors from around the world.
+A community-maintained checklist of Oreo cookies from around the world. Fork the repository, track the varieties you've tasted, and share new discoveries with the community.
 
-The goal is simple: **discover, document, and taste as many Oreo flavors as possible.**
+[**Open the flavor checklist →**](flavors.md) · [**Fork this repository →**](https://github.com/cafecitosoftware/oreo-flavors/fork)
 
-## What belongs here?
+## Start your own checklist
 
-This repository is for documenting Oreo products and flavors, including:
+1. Click **Fork** at the top of [the original repository](https://github.com/cafecitosoftware/oreo-flavors), then **Create fork**.
+2. Open [`flavors.md`](flavors.md) in your fork and click the pencil (**Edit this file**).
+3. For each cookie you've tried, change `- [ ]` to `- [x]`.
+4. Click **Commit changes** to save your personal progress. Repeat whenever you try something new.
+5. Optionally, record a date, rating or notes in [`tasting-notes.md`](tasting-notes.md).
 
-- Current flavors
-- Limited editions
-- Seasonal flavors
-- Regional/international flavors
-- Discontinued flavors
-- Special collaborations
+Example (only an illustration):
 
-This is the **master flavor list**. Personal tasting notes and ratings should live in your own tasting repository.
-
-## Repository structure
-
-```text
-oreo-flavors/
-├── README.md
-├── FLAVORS.md
-├── CONTRIBUTING.md
-└── .github/
-    ├── PULL_REQUEST_TEMPLATE.md
-    └── ISSUE_TEMPLATE/
-        └── new-flavor.md
+```markdown
+- [x] Original
+- [ ] Golden
+- [x] Mint
 ```
 
-## How to contribute
+No software installation, separate account beyond GitHub, or database needed. A public fork and its commit history are visible to others, so avoid adding private information.
 
-Found an Oreo flavor that isn't listed?
+## Explore the checklist
 
-1. Fork this repository.
-2. Create a branch for your addition.
-3. Add the flavor to `FLAVORS.md`.
-5. Include a source or evidence when possible.
-6. Open a Pull Request.
-7. Maintainers will review the submission.
-8. Once approved, the flavor will be added to the master list.
+- [Classic & everyday flavors](flavors.md#classic--everyday-flavors)
+- [Cookie & filling variations](flavors.md#cookie--filling-variations)
+- [Seasonal & limited editions](flavors.md#seasonal--limited-editions)
+- [Collaborations](flavors.md#collaborations)
+- [International & regional flavors](flavors.md#international--regional-flavors)
 
-Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before submitting.
+The upstream list is intentionally unmarked. It's a community starter catalog, not an exhaustive list or a guarantee of store availability.
 
-## Flavor checklist
+## Keep your fork up to date
 
-See [`FLAVORS.md`](FLAVORS.md) for the human-friendly checklist.
+Use GitHub's **Sync fork** → **Update branch** when new flavors are added upstream. If GitHub reports a conflict in `flavors.md`, resolve it by keeping your existing checkmarks and adding new entries unchecked. Do not discard your personal commits to sync. You can also copy new entries manually from upstream.
 
-## Data guidelines
+## Contribute a missing flavor
 
-Please use the commonly recognized product/flavor name and avoid duplicate entries.
+Open a [new flavor issue](https://github.com/cafecitosoftware/oreo-flavors/issues/new?template=new-flavor.md) or submit a pull request that adds the flavor and supporting source. Keep personal checkmarks and tasting notes out of upstream pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
-If a flavor has substantially different versions by country or release, document them separately when appropriate.
+## Repository files
+
+| File | Purpose |
+| --- | --- |
+| [flavors.md](flavors.md) | Master checklist; edit this in your fork |
+| [tasting-notes.md](tasting-notes.md) | Optional personal tasting journal |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to suggest or add releases |
+| [LICENSE](LICENSE) | Project license |
 
 ## Disclaimer
 
-Oreo is a trademark of Mondelēz International. This is an unofficial, community-maintained project and is not affiliated with or endorsed by Mondelēz International.
+OREO is a trademark of Mondelēz International. This is an unofficial, community-maintained project and is not affiliated with or endorsed by Mondelēz International. Product availability varies by country and time.

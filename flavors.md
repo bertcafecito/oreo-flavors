@@ -1,28 +1,103 @@
-# Oreo Flavor Checklist
+# 🍪 Oreo Flavor Checklist
 
-Use this file as the human-friendly master checklist.
+Check off each variety you have tasted in your own fork. All boxes are deliberately unchecked in the upstream repository.
 
-> Contributors: Please add new flavors and editing existing entries through a Pull Request rather than editing existing entries.
+Edit this Markdown file, change `- [ ]` to `- [x]` beside a flavor, and commit your changes. You can keep optional dates, ratings and notes in [tasting-notes.md](tasting-notes.md).
 
-## Classic
+This is a growing catalog of sandwich cookies and selected cookie variations, not a complete worldwide release history or a shopping/availability guide. Unless otherwise noted, entries refer to U.S. releases; years indicate a documented release, not necessarily the first or only release.
+
+## Classic & everyday flavors
+
+United States; both current and past releases. No guarantee of current availability. Sources: [OREO Classics](https://www.oreo.com/collections/classics), [OREO Flavors](https://www.oreo.com/collections/all?collection=Flavors), [Snack History](https://www.snackhistory.com/oreo-flavors/).
 
 - [ ] Original
+- [ ] Golden
+- [ ] Birthday Cake
+- [ ] Chocolate Creme
+- [ ] Dark Chocolate
+- [ ] Java Chip
+- [ ] Lemon
+- [ ] Mint
+- [ ] Peanut Butter
+- [ ] Toffee Crunch
+
+## Cookie & filling variations
+
+Different cookie formats are included for collectors who want to count them separately. Sources: [OREO Classics](https://www.oreo.com/collections/classics), [OREO Gluten Free](https://www.oreo.com/collections/gluten-free), [OREO catalog](https://www.oreo.com/collections/all), [Snack History](https://www.snackhistory.com/oreo-flavors/).
+
 - [ ] Double Stuf
 - [ ] Mega Stuf
-- [ ] Golden
+- [ ] The Most Stuf
+- [ ] Mini Original
+- [ ] Thins Original
+- [ ] Thins Golden
+- [ ] Thins Mint
+- [ ] Thins Chocolate Ganache
+- [ ] Gluten Free Original
+- [ ] Gluten Free Double Stuf
+- [ ] Gluten Free Golden
+- [ ] Gluten Free Lemon
+- [ ] Gluten Free Mint
+- [ ] Zero Sugar
 
-## Seasonal / Limited
+## Seasonal & limited editions
 
-- [ ] Chicken & Waffles — United States — 2026
-- [ ] Deep Fried — United States — 2026
-- [ ] Banana Pudding — United States — 2026
+U.S. releases, including discontinued flavors and returning favorites. Sources: [Glamour (2015 archive)](https://www.glamour.com/story/special-oreos-flavors-limited-edition), [History Oasis](https://www.historyoasis.com/post/discontinued-oreos), [Snack History](https://www.snackhistory.com/oreo-flavors/), [OREO limited editions](https://www.oreo.com/collections/limited-edition), [OREO varieties archive](https://en.wikipedia.org/wiki/List_of_Oreo_varieties), [Salted Caramel Shortbread product](https://www.oreo.com/products/salted-caramel-shortbread-creme-with-sugar-crystals-sandwich-cookies-family-size-2-pack), [2026 Twist, Lick, Vote release](https://www.oreo.com/twist-lick-vote-press-release).
+
+- [ ] Apple Pie à la Mode — 2025
+- [ ] Banana Pudding — 2026
+- [ ] Banana Split — 2013
+- [ ] Black & White — 2024
+- [ ] Blackout Cake — 2023
+- [ ] Blueberry Pie — 2016
+- [ ] Candy Corn — 2012
+- [ ] Caramel Apple — 2014
+- [ ] Chicken & Waffles — 2026
+- [ ] Chocolate Covered Pretzel — 2025
+- [ ] Churro
+- [ ] Cinnamon Bun
+- [ ] Cookie Dough — 2014
+- [ ] Cookies & Creme
+- [ ] Cotton Candy — 2015
+- [ ] Deep Fried — 2026
+- [ ] Dirt Cake — 2024
+- [ ] Fruit Punch — 2014
+- [ ] Gingerbread — 2012
+- [ ] Limeade — 2014
+- [ ] Marshmallow Crispy — 2014
+- [ ] Mystery (Fruity Pebbles) — 2017
+- [ ] Neapolitan
+- [ ] Peanut Butter & Jelly — 2017
+- [ ] Peppermint / Candy Cane — 2012
+- [ ] Pumpkin Spice — 2014
+- [ ] Red Velvet — 2015
+- [ ] Root Beer Float — 2014
+- [ ] S'mores — 2015
+- [ ] Salted Caramel Shortbread (Golden wafers)
+- [ ] Snickerdoodle — 2022
+- [ ] Space Dunk — 2024
+- [ ] Strawberries & Creme — 2013
+- [ ] Watermelon — 2013
+
+## Collaborations
+
+Sources: [Snack History](https://www.snackhistory.com/oreo-flavors/), [Glamour archive](https://www.glamour.com/story/special-oreos-flavors-limited-edition), [2016–2017 history](https://www.historyoasis.com/post/discontinued-oreos), [Post Malone announcement](https://www.prnewswire.com/news-releases/oreo-and-post-malone-team-up-to-bring-fans-what-posty-calls-the-best-oreo-ever-302357500.html), [Selena Gomez announcement](https://www.prnewswire.com/news-releases/the-oreo-brand-and-global-artist-selena-gomez-dream-up-an-iconic-new-oreo-cookie-by-selena-for-selenators-302459696.html), [OREO BTS](https://www.oreo.com/products/bts-brown-sugar-pancake).
+
+- [ ] BTS (Brown Sugar Pancake) — 2026
+- [ ] Coca-Cola — 2024
+- [ ] DQ Blizzard
+- [ ] Post Malone (Salted Caramel & Shortbread) — 2025
+- [ ] Reese's Peanut Butter Cup — 2014
+- [ ] Selena Gomez (Horchata-inspired) — 2025
+- [ ] Swedish Fish — 2016
+
+## International & regional flavors
+
+Additional regional releases are welcome. Source: [Chicago Sun-Times (China launches)](https://chicago.suntimes.com/2018/8/29/18338611/new-oreo-flavors-hot-chicken-wing-and-wasabi).
+
+- [ ] Hot Chicken Wing — China — 2018
+- [ ] Wasabi — China — 2018
 
 ---
 
-## Adding a flavor
-
-Use this format:
-
-```markdown
-- [ ] Flavor Name — Country/Region — Year (if known)
-```
+Missing a flavor? Follow the [contribution guide](CONTRIBUTING.md).
