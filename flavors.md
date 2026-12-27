@@ -62,6 +62,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Caramel Apple — 2014
 - [ ] Chicken & Waffles — 2026
 - [ ] Chocolate Covered Pretzel — 2025
+- [ ] Chocolate Hazelnut (Golden wafers) — 2018
+  Source: [source](https://www.snackandbakery.com/articles/91016-oreo-chocolate-hazelnut-and-spicy-hot-cinnamon-flavors)
 - [ ] Chocolate Marshmallow — 2020
   Source: [source](https://www.wral.com/archive/18868726/)
 - [ ] Chocolate Strawberry — 2016
