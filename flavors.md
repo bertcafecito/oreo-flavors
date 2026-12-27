@@ -59,6 +59,8 @@ Different cookie formats are included for collectors who want to count them sepa
   Source: [source](https://www.oreo.com/products/oreo-thins-extra-stuf-chocolate-sandwich-cookies?Size=1+Pack)
 - [ ] Thins Pistachio — 2018
   Source: [source](https://www.tastingtable.com/695300/new-oreo-flavors/)
+- [ ] Thins Tiramisu — 2024
+  Source: [source](https://www.bakingbusiness.com/articles/60995-oreo-introduces-two-new-flavors)
 
 ## Seasonal & limited editions
 
