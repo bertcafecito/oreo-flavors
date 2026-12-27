@@ -66,6 +66,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
 - [ ] Churro
 - [ ] Cinnamon Bun
+- [ ] Cookie Butter — 2017
+  Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
 - [ ] Cookie Dough — 2014
 - [ ] Cookies & Creme
 - [ ] Cotton Candy — 2015
