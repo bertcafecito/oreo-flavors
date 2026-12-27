@@ -60,6 +60,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Blueberry Pie — 2016
 - [ ] Candy Corn — 2012
 - [ ] Caramel Apple — 2014
+- [ ] Cherry Cola — 2018
+  Source: [source](https://www.confectionerynews.com/Article/2017/12/20/Pina-Colada-Oreos-Three-new-flavors-coming-to-the-US/)
 - [ ] Chicken & Waffles — 2026
 - [ ] Chocolate Covered Pretzel — 2025
 - [ ] Chocolate Hazelnut (Golden wafers) — 2018
