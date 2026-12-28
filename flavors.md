@@ -14,7 +14,7 @@ United States; both current and past releases. No guarantee of current availabil
 - [x] Golden
 - [x] Birthday Cake
 - [ ] Chocolate Creme
-- [ ] Dark Chocolate
+- [x] Dark Chocolate
 - [ ] Java Chip
 - [ ] Lemon
 - [ ] Mint
@@ -30,9 +30,9 @@ United States; both current and past releases. No guarantee of current availabil
 Different cookie formats are included for collectors who want to count them separately. Sources: [OREO Classics](https://www.oreo.com/collections/classics), [OREO Gluten Free](https://www.oreo.com/collections/gluten-free), [OREO catalog](https://www.oreo.com/collections/all), [Snack History](https://www.snackhistory.com/oreo-flavors/).
 
 - [x] Double Stuf
-- [ ] Mega Stuf
-- [ ] The Most Stuf
-- [ ] Mini Original
+- [x] Mega Stuf
+- [x] The Most Stuf
+- [x] Mini Original
 - [ ] Thins Original
 - [ ] Thins Golden
 - [ ] Thins Mint
@@ -72,12 +72,12 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 
 - [ ] Apple Cider Donut — 2021
   Source: [source](https://www.wilx.com/2021/07/09/oreo-leaps-into-fall-announcing-two-limited-edition-flavors/)
-- [ ] Apple Pie à la Mode — 2025
+- [x] Apple Pie à la Mode — 2025
 - [ ] Banana Pudding — 2026
 - [ ] Banana Split — 2013
 - [ ] Black & White — 2024
 - [ ] Blackout Cake — 2023
-- [ ] Blueberry Pie — 2016
+- [x] Blueberry Pie — 2016
 - [x] Brookie-O — 2021
   Source: [source](https://www.wilx.com/2021/07/09/oreo-leaps-into-fall-announcing-two-limited-edition-flavors/)
 - [ ] Brownie Batter — 2015
@@ -90,7 +90,7 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
 - [ ] Cherry Blossom Matcha Thins — 2025
   Source: [source](https://www.brandeating.com/2025/05/oreo-giving-away-1000-packages-of-cherry-blossom-matcha-oreo-thins.html)
-- [ ] Cherry Cola — 2018
+- [x] Cherry Cola — 2018
   Source: [source](https://www.confectionerynews.com/Article/2017/12/20/Pina-Colada-Oreos-Three-new-flavors-coming-to-the-US/)
 - [x] Chicken & Waffles — 2026
 - [ ] Choco Chip — 2016
@@ -104,8 +104,8 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [source](https://www.wral.com/archive/18868726/)
 - [ ] Chocolate Strawberry — 2016
   Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
-- [ ] Churro
-- [ ] Cinnamon Bun
+- [x] Churro
+- [x] Cinnamon Bun
 - [ ] Cookie Butter — 2017
   Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
 - [ ] Cookie Dough — 2014
@@ -129,7 +129,7 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
   Source: [source](https://www.theimpulsivebuy.com/wordpress/2017/10/31/review-limited-edition-hot-cocoa-oreo-cookies/?noamp=mobile)
 - [ ] Jelly Donut — 2017
   Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
-- [ ] Kettle Corn — 2018
+- [x] Kettle Corn — 2018
   Source: [source](https://www.confectionerynews.com/Article/2017/12/20/Pina-Colada-Oreos-Three-new-flavors-coming-to-the-US/)
 - [ ] Key Lime Pie — 2015
   Source: [source](https://www.eatthis.com/most-unique-oreo-flavors/)
@@ -158,12 +158,12 @@ U.S. releases, including discontinued flavors and returning favorites. Sources: 
 - [ ] Rocky Road Trip — 2018
   Source: [source](https://www.taquitos.net/cookies/Rocky-Road-Trip-Oreo)
 - [ ] Root Beer Float — 2014
-- [ ] S'mores — 2015
+- [x] S'mores — 2015
 - [ ] Salted Caramel Brownie — 2021
   Source: [source](https://www.wilx.com/2021/07/09/oreo-leaps-into-fall-announcing-two-limited-edition-flavors/)
-- [ ] Salted Caramel Shortbread (Golden wafers)
+- [x] Salted Caramel Shortbread (Golden wafers)
 - [ ] Snickerdoodle — 2022
-- [ ] Space Dunk — 2024
+- [x] Space Dunk — 2024
 - [ ] Strawberries & Creme — 2013
 - [ ] Strawberry Frosted Donut — 2021
   Source: [source](https://www.perfumerflavorist.com/flavor/sweet-applications/news/21875245/oreo-to-release-limited-edition-strawberry-frosted-donut-flavor)
@@ -184,7 +184,7 @@ Sources: [Snack History](https://www.snackhistory.com/oreo-flavors/), [Glamour a
 - [ ] Baskin-Robbins Mint Chocolate Chip — 2019
   Source: [source](https://www.taquitos.net/cookies/Baskin-Robbins-Mint-Chocolate-Chip-Oreo)
 - [x] BTS (Brown Sugar Pancake) — 2026
-- [ ] Coca-Cola — 2024
+- [x] Coca-Cola — 2024
 - [ ] DQ Blizzard
 - [ ] Dunkin' Donuts Mocha — 2017
   Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
@@ -192,7 +192,7 @@ Sources: [Snack History](https://www.snackhistory.com/oreo-flavors/), [Glamour a
   Source: [source](https://www.taquitos.net/cookies/Oreo-Good-Humor-Strawberry-Shortcake)
 - [ ] Marvel Stuf of Doom (Toasted Marshmallow) — 2026
   Source: [source](https://www.prnewswire.com/news-releases/introducing-the-marvel-oreo-stuf-of-doom-cookies-the-culmination-of-marvel-and-the-oreo-brands-iconic-collaboration-302692099.html)
-- [ ] Peeps — 2017
+- [x] Peeps — 2017
   Source: [source](https://www.theimpulsivebuy.com/wordpress/oreo-cookie-flavor-list/)
 - [x] Post Malone (Salted Caramel & Shortbread) — 2025
 - [ ] Reese's Peanut Butter Cup — 2014
