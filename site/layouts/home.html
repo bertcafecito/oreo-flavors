@@ -1,0 +1,341 @@
+{{- $catalog := site.Data.flavors -}}
+{{- $repo := site.Params.repository -}}
+{{- $total := len $catalog.flavors -}}
+<!doctype html>
+<html lang="{{ site.Language.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.Title }} | Your cookie collection</title>
+  <meta name="description" content="{{ site.Params.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.Title }}">
+  <meta property="og:description" content="{{ site.Params.description }}">
+  <meta property="og:url" content="{{ site.Home.Permalink }}">
+  <meta property="og:image" content="{{ "images/social-preview.jpg" | absURL }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="{{ site.Home.Permalink }}">
+  <script>
+    try {
+      const preference = localStorage.getItem("oreo-flavor-tasting:theme:v1");
+      if (preference === "light" || preference === "dark") document.documentElement.dataset.theme = preference;
+    } catch (error) { /* CSS follows the system when storage is unavailable. */ }
+  </script>
+  <link rel="stylesheet" href="{{ "css/tracker.css" | relURL }}">
+  <script src="{{ "js/tracker.js" | relURL }}" defer></script>
+</head>
+<body>
+  {{ partial "site-link.html" (dict "href" "#catalog" "text" "Skip to checklist" "class" "skip-link") }}
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="{{ site.Home.RelPermalink }}">
+        <span class="brand-cookie" aria-hidden="true">🍪</span>
+        <span>Oreo Flavor Tasting <small>by Cafecito Software</small></span>
+      </a>
+      <nav aria-label="Project links">
+        {{ partial "site-link.html" (dict "href" $repo "text" "Repository") }}
+        {{ partial "site-link.html" (dict "href" (printf "%s/blob/main/CONTRIBUTING.md" $repo) "text" "Contribute") }}
+        {{ partial "site-link.html" (dict "href" $repo "text" (`<span aria-hidden="true">★</span> Star on GitHub` | safeHTML) "class" "star-link" "title" "Open the repository and select Star") }}
+        <div id="theme-controls" class="theme-controls" hidden>
+          <label for="theme-select">Theme</label>
+          <select id="theme-select">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <h1 id="page-title">Your tasting checklist</h1>
+        <p>Find your next favorite, check off the cookies you've tried, and watch your collection grow.</p>
+        <div class="progress-card">
+          <div class="progress-top">
+            <div><strong id="tried-count">0</strong><span class="progress-total"> / {{ $total }} tasted</span></div>
+            <span class="percentage" id="percent">0%</span>
+          </div>
+          <progress id="progress" value="0" max="{{ $total }}" aria-label="Flavor collection progress"></progress>
+          <p id="progress-label" aria-live="polite">Your next cookie awaits.</p>
+          <div id="share-controls" hidden>
+            <button id="open-share" class="button primary" type="button" aria-haspopup="dialog">Share my progress</button>
+          </div>
+          <div id="backup-controls" class="backup-controls" hidden>
+            <button id="export-progress" class="text-button" type="button">Export progress</button>
+            <button id="import-progress" class="text-button" type="button">Import progress</button>
+            <input id="progress-file" type="file" accept=".json,application/json" hidden>
+            <p class="backup-help">Back up checkmarks and private tasting notes, or merge a backup from another browser. Keep your backup private.</p>
+            <p id="backup-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      <img class="hero-image" src="{{ "images/social-preview.jpg" | relURL }}" width="1280" height="640" alt="Playful chocolate sandwich cookie mascots with a coffee cup and a tasting checklist.">
+    </section>
+
+    {{- $milestones := slice
+      (dict "id" "cookie-rookie" "title" "Cookie Rookie" "goal" 5 "unit" "flavors" "icon" "🍪")
+      (dict "id" "explorer" "title" "Explorer" "goal" 15 "unit" "flavors" "icon" "🧭")
+      (dict "id" "collector" "title" "Collector" "goal" 25 "unit" "flavors" "icon" "🏅")
+      (dict "id" "master" "title" "Master" "goal" 50 "unit" "flavors" "icon" "🏆")
+      (dict "id" "legend" "title" "Legend" "goal" 100 "unit" "flavors" "icon" "👑")
+      (dict "id" "global-collector" "title" "Global Collector" "goal" 5 "unit" "markets" "icon" "🌍") -}}
+    <details class="achievements" id="achievements" hidden>
+      <summary><span>Collector achievements</span><span id="achievement-count" aria-live="polite">0 of 6 unlocked</span></summary>
+      <p class="achievement-help">Optional milestones for your personal collection. Global Collector counts distinct documented markets of flavors you mark tasted that have an individual source. It does not track where you live or taste them.</p>
+      <div class="achievement-grid">
+        {{ range $milestones }}
+        {{- $svg := printf `<svg xmlns="http://www.w3.org/2000/svg" width="292" height="30" viewBox="0 0 292 30" role="img"><title>Oreo collector: %s</title><rect width="292" height="30" rx="6" fill="#321c13"/><path d="M118 0h168a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6H118z" fill="#31674c"/><g fill="#fffdf8" font-family="Verdana,Arial,sans-serif" font-size="12" text-anchor="middle"><text x="59" y="19">Oreo collector</text><text x="205" y="19" font-weight="bold">%s</text></g></svg>` .title .title -}}
+        {{- $badge := resources.FromString (printf "badges/%s.svg" .id) $svg -}}
+        <article class="achievement" data-achievement="{{ .id }}" data-goal="{{ .goal }}" data-unit="{{ .unit }}" data-unlocked="false">
+          <div class="achievement-title"><span class="achievement-icon" aria-hidden="true">{{ .icon }}</span><h3>{{ .title }}</h3></div>
+          <p class="achievement-state">In progress</p>
+          <progress max="{{ .goal }}" value="0" aria-label="{{ .title }} progress"></progress>
+          <p class="achievement-progress">0 / {{ .goal }} {{ .unit }}</p>
+          <button type="button" class="button secondary achievement-share" disabled data-badge-url="{{ $badge.Permalink }}" data-badge-preview="{{ $badge.RelPermalink }}">Share badge</button>
+        </article>
+        {{ end }}
+      </div>
+    </details>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <div>
+          <h2 id="catalog-title">Explore the flavors</h2>
+          <p>Check a flavor when you've tasted it. No sign-in needed.</p>
+        </div>
+        <div class="catalog-actions">
+          <button id="print-checklist" class="button secondary" type="button" hidden>Print full checklist</button>
+          {{ partial "site-link.html" (dict "href" (printf "%s/issues/new?template=new-flavor.yml" $repo) "text" "+ Suggest a flavor" "class" "button secondary") }}
+        </div>
+      </div>
+      <noscript><p class="notice">JavaScript is disabled. You can browse the entire catalog, but personal checkmarks and notes require JavaScript.</p></noscript>
+      <p class="notice" id="storage-notice" hidden>Your browser is not allowing local storage. Checkmarks and notes may last only until you leave or refresh this page.</p>
+      <div id="controls" class="controls" hidden>
+        <div class="search-wrap">
+          <label for="search">Search flavors</label>
+          <input type="search" id="search" placeholder="Try chocolate, matcha, Japan…" autocomplete="off">
+        </div>
+        <div class="filter-wrap">
+          <label for="category">Collection</label>
+          <select id="category">
+            <option value="all">All collections</option>
+            {{ range $catalog.categories }}<option value="{{ .id }}">{{ .title }}</option>{{ end }}
+          </select>
+        </div>
+        <div class="filter-wrap">
+          <label for="tasting-filter">Tasting status</label>
+          <select id="tasting-filter">
+            <option value="all">All flavors</option>
+            <option value="untried">Not yet tasted</option>
+            <option value="tried">Tasted</option>
+          </select>
+        </div>
+        <div class="filter-wrap">
+          <label for="country">Country</label>
+          <select id="country"><option value="all">All countries</option></select>
+        </div>
+        <div class="filter-wrap">
+          <label for="release-year">Release year</label>
+          <select id="release-year"><option value="all">All years</option></select>
+        </div>
+        <div class="filter-wrap">
+          <label for="availability">Availability</label>
+          <select id="availability">
+            <option value="all">All statuses</option>
+            <option value="available">Documented available</option>
+            <option value="discontinued">Documented discontinued</option>
+            <option value="unknown">Not verified</option>
+          </select>
+        </div>
+        <div class="filter-wrap">
+          <label for="catalog-view">Group by</label>
+          <select id="catalog-view">
+            <option value="collection">Collection</option>
+            <option value="year">Release history (newest first)</option>
+          </select>
+        </div>
+        <div class="filter-wrap">
+          <label for="journal-filter">My tasting journal</label>
+          <select id="journal-filter">
+            <option value="all">All flavors</option>
+            <option value="recorded">With journal entries</option>
+            <option value="favorites">Would buy again</option>
+            <option value="liked">Thumbs up</option>
+            <option value="disliked">Thumbs down</option>
+          </select>
+        </div>
+        <p class="filter-help">Release years refer to documented releases or rereleases, not current stock. Availability is shown only as recorded in the catalog.</p>
+      </div>
+      <div class="results-bar">
+        <p id="results-count" aria-live="polite">{{ $total }} flavors</p>
+        <button id="reset-filters" class="text-button" type="button" hidden>Clear filters</button>
+      </div>
+
+      <div id="empty" class="empty-state" role="status" hidden>
+        <span aria-hidden="true">🍪</span>
+        <h3>No matching flavors</h3>
+        <p>Try a different search or clear the filters.</p>
+      </div>
+
+      <div id="category-view">
+      {{ range $category := $catalog.categories }}
+      {{ $entries := where $catalog.flavors "category" $category.id }}
+      <section class="collection" data-category="{{ $category.id }}" aria-labelledby="category-{{ $category.id }}">
+        <div class="collection-heading">
+          <h3 id="category-{{ $category.id }}">{{ $category.title }}</h3>
+          <span class="collection-count">{{ len $entries }} flavors</span>
+        </div>
+        <ul class="flavor-list">
+          {{ range $flavor := $entries }}
+          <li class="flavor" data-flavor-id="{{ .id }}" data-category="{{ .category }}" data-country="{{ .country | default "unknown" }}" data-market-verified="{{ if and .country .market (eq .reference_scope "entry") .references }}true{{ else }}false{{ end }}" data-year="{{ .release_year | default "unknown" }}" data-availability="{{ .status }}" data-search="{{ .name }} {{ .market | default "Unknown market" }}">
+            <div class="flavor-content">
+              <label class="flavor-label" for="flavor-{{ .id }}">
+                <input type="checkbox" id="flavor-{{ .id }}" class="taste-checkbox" data-id="{{ .id }}" disabled>
+                <span class="flavor-info">
+                  <strong>{{ .name }}</strong>
+                  <span class="metadata">{{ .market | default "Unknown market" }} <span aria-hidden="true">·</span> {{ .release_year | default "Year unknown" }}</span>
+                  <span class="availability-label" data-status="{{ .status }}">{{ if eq .status "available" }}Documented available{{ else if eq .status "discontinued" }}Documented discontinued{{ else }}Availability not verified{{ end }}</span>
+                </span>
+              </label>
+              {{ if .references }}
+              <details class="sources">
+                <summary>Evidence</summary>
+                <ul>
+                  {{ range .references }}<li>{{ partial "site-link.html" (dict "href" .url "text" .title) }}</li>{{ end }}
+                </ul>
+              </details>
+              {{ else }}
+              <details class="sources">
+                <summary>Category sources</summary>
+                <p>General references, not individual verification of this flavor.</p>
+                <ul>{{ range $category.references }}<li>{{ partial "site-link.html" (dict "href" .url "text" .title) }}</li>{{ end }}</ul>
+              </details>
+              {{ end }}
+            </div>
+            <div class="journal-row" hidden>
+              <button class="text-button journal-edit" type="button" aria-label="Add tasting notes for {{ .name }}">Add tasting notes</button>
+              <span class="journal-summary"></span>
+            </div>
+          </li>
+          {{ end }}
+        </ul>
+        <details class="category-sources">
+          <summary>About this collection and its sources</summary>
+          {{ with $category.description }}<p>{{ . }}</p>{{ end }}
+          <p>General category references are not individual verification of every release.</p>
+          <ul>{{ range $category.references }}<li>{{ partial "site-link.html" (dict "href" .url "text" .title) }}</li>{{ end }}</ul>
+        </details>
+      </section>
+      {{ end }}
+      </div>
+      <div id="history-view" hidden></div>
+      <div class="bottom-actions">
+        <p>Checkmarks and tasting notes stay in this browser, not in the public catalog.</p>
+        <button class="text-button danger" type="button" id="reset-progress" hidden>Reset tasting progress</button>
+      </div>
+    </section>
+    <section id="print-view" aria-labelledby="print-title">
+      <h1 id="print-title">Oreo Flavor Tasting Checklist</h1>
+      <p id="print-progress">0 of {{ $total }} flavors tasted</p>
+      <p class="print-url">{{ site.Home.Permalink }}</p>
+      {{ range $category := $catalog.categories }}
+      <section class="print-collection">
+        <h2>{{ $category.title }}</h2>
+        <ul>
+          {{ range where $catalog.flavors "category" $category.id }}
+          <li data-print-id="{{ .id }}" data-checked="false"><span class="print-box" aria-hidden="true"></span><span>{{ .name }}</span></li>
+          {{ end }}
+        </ul>
+      </section>
+      {{ end }}
+      <p class="print-disclaimer">Independent, fan-maintained project by Cafecito Software; not affiliated with or endorsed by Mondelēz International.</p>
+    </section>
+  </main>
+
+  <dialog id="share-dialog" aria-labelledby="share-title" aria-describedby="share-help">
+    <h2 id="share-title">Share your cookie collection</h2>
+    <p id="share-help">Only your tasted count, catalog total, percentage and tracker link are included. Your ratings and tasting notes stay private.</p>
+    <canvas id="share-card" width="1200" height="630" role="img" aria-label="Collection progress card" hidden></canvas>
+    <label for="share-text">Shareable text</label>
+    <textarea id="share-text" readonly rows="4" spellcheck="false"></textarea>
+    <div class="share-actions">
+      <button id="native-share" class="button primary" type="button" hidden>Share text</button>
+      <button id="copy-share" class="button secondary" type="button">Copy text</button>
+      <button id="download-share" class="button secondary" type="button" hidden>Download PNG card</button>
+      <button id="close-share" class="text-button" type="button">Close</button>
+    </div>
+    <p id="share-status" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <dialog id="achievement-dialog" aria-labelledby="achievement-dialog-title" aria-describedby="achievement-dialog-help">
+    <h2 id="achievement-dialog-title">Share your achievement</h2>
+    <p id="achievement-dialog-help">Copy badge Markdown into a GitHub README, issue or discussion. It shares only the chosen milestone and public tracker link, not your tasting notes or list of flavors. The badge is self-reported.</p>
+    <img id="achievement-badge-preview" alt="" width="292" height="30">
+    <label for="achievement-markdown">GitHub Markdown</label>
+    <textarea id="achievement-markdown" readonly rows="4" spellcheck="false"></textarea>
+    <div class="share-actions">
+      <button id="copy-achievement" class="button primary" type="button">Copy Markdown</button>
+      <button id="close-achievement" class="text-button" type="button">Close</button>
+    </div>
+    <p id="achievement-share-status" role="status" aria-live="polite"></p>
+  </dialog>
+
+  <dialog id="journal-dialog" aria-labelledby="journal-title" aria-describedby="journal-help">
+    <form id="journal-form">
+      <h2 id="journal-title">Tasting notes</h2>
+      <p id="journal-help">All fields are optional. Ratings and notes are private to this browser. Saving does not change your checkmark.</p>
+      <div class="journal-fields">
+        <fieldset id="journal-rating" class="journal-rating-field">
+          <legend>Your rating</legend>
+          <div class="rating-options">
+            <label class="rating-option"><input type="radio" name="journal-rating" id="rating-none" value="" checked autofocus><span>Not rated</span></label>
+            <label class="rating-option"><input type="radio" name="journal-rating" id="rating-up" value="up"><span>👍 Thumbs up</span></label>
+            <label class="rating-option"><input type="radio" name="journal-rating" id="rating-down" value="down"><span>👎 Thumbs down</span></label>
+          </div>
+        </fieldset>
+        <div>
+          <label for="journal-date">Tasting date</label>
+          <input id="journal-date" type="date" max="9999-12-31">
+        </div>
+        <div>
+          <label for="journal-buy">Would buy again?</label>
+          <select id="journal-buy">
+            <option value="">Not decided</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+            <option value="unsure">Maybe</option>
+          </select>
+        </div>
+        <div class="journal-notes-field">
+          <label for="journal-notes">Tasting notes (optional, up to 1,000 characters)</label>
+          <textarea id="journal-notes" maxlength="1000" rows="4" placeholder="What did you think of the flavor?"></textarea>
+        </div>
+      </div>
+      <p id="journal-error" role="alert" hidden></p>
+      <div class="journal-actions">
+        <button class="button secondary" id="journal-cancel" type="button">Cancel</button>
+        <button class="button primary" id="journal-save" type="submit">Save notes</button>
+        <button class="text-button danger" id="journal-delete" type="button" hidden>Delete entry</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong>☕ Cafecito Software</strong>
+        <p>Independent, fan-maintained project. Not affiliated with or endorsed by Mondelēz International. OREO is a trademark of its owner. Release years describe documented releases; availability varies.</p>
+      </div>
+      <nav aria-label="More project links">
+        {{ partial "site-link.html" (dict "href" $repo "text" "View source") }}
+        {{ partial "site-link.html" (dict "href" (printf "%s/blob/main/CONTRIBUTING.md" $repo) "text" "Contribution guide") }}
+        {{ partial "site-link.html" (dict "href" (printf "%s/discussions" $repo) "text" "Community discussions") }}
+        {{ partial "site-link.html" (dict "href" "https://www.kaggle.com/datasets/bertcafecito/oreo-flavors" "text" "Download dataset on Kaggle") }}
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

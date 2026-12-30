@@ -52,6 +52,28 @@ The [canonical JSON catalog](data/flavors.json) is the single source of truth. T
 
 Download a file using its GitHub **Raw** or download button. See the [data dictionary](docs/data-dictionary.md) and [JSON schema](data/flavors.schema.json) for stable IDs, documented release years, unknown values, and source attribution. The public catalog never includes personal tasting progress.
 
+## 📦 Kaggle dataset distribution
+
+**[Download the dataset on Kaggle](https://www.kaggle.com/datasets/bertcafecito/oreo-flavors)**. The [Kaggle publishing guide](docs/kaggle.md) documents the versioned CSV/JSON package, source attribution, existing MIT terms and release workflow. GitHub remains the canonical catalog; private tasting records and images are not distributed.
+
+## 🌐 Web tasting tracker
+
+A mobile-friendly Hugo tracker is included in this repository. Browse and search the catalog by collection, country, documented release year, availability or tasting status; switch to release history to explore newest documented releases first; check off flavors and track your personal progress in your browser without a GitHub account. When GitHub Pages is enabled, the site is published at [the tracker URL](https://cafecitosoftware.github.io/oreo-flavors/).
+
+Release history includes rereleases and clearly marks unknown years. Availability is separate from release history; an unverified listing does not establish current stock.
+
+Keep a private tasting journal for each flavor: give it a thumbs up or thumbs down, record a tasting date, write notes, and mark whether you would buy it again. Filter your collection by journal entries, favorites, thumbs-up ratings, or thumbs-down ratings. Notes stay in your browser, separate from checkmarks and the public dataset.
+
+External evidence, GitHub, and Kaggle links open in a separate browser tab so your tasting checklist, filters and browsing position stay intact. Internal navigation stays in the current tab.
+
+Choose **System**, **Light**, or **Dark** in the header to personalize the tracker, and use **Print full checklist** for an ink-friendly, categorized paper checklist or PDF with your current checkmarks. Printing includes the full catalog regardless of filters and excludes private tasting notes.
+
+Open **Collector achievements** to unlock Cookie Rookie (5), Explorer (15), Collector (25), Master (50), Legend (100), and Global Collector (5 individually sourced catalog markets). Achievements are calculated from your local checkmarks; optionally copy an unlocked badge as GitHub Markdown. No journal entries or location data are shared.
+
+Use **Share my progress** to preview and share your aggregate tasted count, percentage and tracker link, copy text, or download a cartoon-style PNG card. Your notes, ratings and individual checkmarks are never included in the shared result.
+
+See the [website development and deployment guide](docs/site.md) for local builds and Pages setup. The website uses the canonical catalog directly; progress stays in your browser. Use **Export progress** to download a private JSON backup of checkmarks and journal entries and **Import progress** to merge it on another browser or device without overwriting existing entries. Version 1 checkmark-only backups still import. No account or upload is required.
+
 ## ✅ Start your personal tasting collection
 
 Start your own Oreo tasting challenge by tracking the flavors you have tried. You only need a GitHub account — no app, installation, database, or subscription.
@@ -145,6 +167,7 @@ There is no cost and no commitment. A star is a simple way to support the projec
 | [data/flavors.csv](data/flavors.csv) | Generated CSV export |
 | [flavors.md](flavors.md) | Generated master flavor checklist |
 | [docs/data-dictionary.md](docs/data-dictionary.md) | Field definitions and evidence rules |
+| [docs/site.md](docs/site.md) | Hugo website development and deployment |
 | [tasting-notes.md](tasting-notes.md) | Optional personal tasting journal |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to suggest or add varieties |
 | [DISCUSSIONS.md](DISCUSSIONS.md) | Collector community, conversation, and moderation guide |
